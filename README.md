@@ -34,4 +34,4 @@ Instead of a basic CRUD app, we simulated how a real data center operates—hand
 <img width="1648" height="738" alt="Screenshot 2026-12-19 032046" src="https://github.com/user-attachments/assets/30201884-78aa-4998-9b3e-3240eee84573" />
 <img width="262" height="142" alt="Screenshot 2026-12-19 032200" src="https://github.com/user-attachments/assets/43b5b2de-f2c6-4f1a-9318-33e41646007e" />
 <img width="1067" height="737" alt="Screenshot 2026-12-19 032234" src="https://github.com/user-attachments/assets/bbd1f3b2-c735-4f61-bf58-f9884890deb3" />
-<img width="1057" height="740" alt="Screenshot 2026-12-19 032405" src="https://github.com/user-attachments/assets/10f729df-7ab6-4c48-a9ed-d86f984f7ac4" />
+
